@@ -32,7 +32,7 @@ class GameConfig:
     pacgum: int = 42
     points_per_pacgum: int = 10
     points_per_super_pacgum: int = 50
-    points_per_ghost: int = 200
+    points_per_ghost: int = 20
     seed: int = 42
     level_max_time: int = 90
 

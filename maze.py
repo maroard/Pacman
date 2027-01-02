@@ -3,8 +3,6 @@
 from dataclasses import dataclass
 from enum import Enum
 
-from config_parser import GameConfig
-
 
 Position = tuple[int, int]
 
@@ -51,5 +49,3 @@ class Maze:
         ):
             return next_x, next_y
         return position
-
-
